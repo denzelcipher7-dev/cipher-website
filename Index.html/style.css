@@ -1,0 +1,210 @@
+.top-logo {
+  width: 45px;
+  height: 42px;
+}
+
+.cart-icon {
+  font-size: 28px;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f3f3f3;
+}
+
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #131921;
+  padding: 12px 15px;
+  color: rgb(200, 200, 200);
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.logo-text {
+  font-size: 22px;
+  font-weight: bold;
+  color: #febd69;
+  letter-spacing: 0.5px;
+}
+
+.nav-search {
+  display: flex;
+  flex-grow: 1;
+  max-width: 600px;
+  margin: 0 30px;
+}
+
+.nav-search input {
+  width: 100%;
+  padding: 8px 12px;
+  border: none;
+  border-radius: 4px 0 0 4px;
+  outline: none;
+}
+
+.search-btn {
+  background-color: #febd69;
+  border: none;
+  padding: 0 16px;
+  border-radius: 0 4px 4px 0;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.nav-right {
+  display: flex;
+  gap: 25px;
+}
+
+
+.nav-right a {
+  color: #e0e0e0;
+  text-decoration: none;
+  display: flex;
+  flex-direction: column;
+  font-size: 14px;
+}
+
+.search-icon-svg {
+  width: 22px;
+  height: 22px;
+  fill: #414040;
+
+}
+
+.nav-right span {
+  font-size: 12px;
+  color: #ccc;
+}
+
+.nav-cart {
+  position: relative;
+  padding-right: 5px;
+}
+
+.R-btn {
+  margin-top: 14px;
+}
+
+.O-btn {
+  margin-top: 0.3px;
+}
+.cart-count {
+  position: absolute;
+  top: 0.3px;
+  right: 6px;
+  background-color: #f08804;
+  color: white !important;
+  border-radius: 50%;
+  padding: 1px 6px;
+  font-size: 10px;
+  font-weight: bold;
+}
+
+.product-container {
+  padding: 30px;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minimax(220px, 1fr));
+  gap: 8px;
+  padding: 20px;
+}
+
+.product-card {
+  background: beige;
+  border: 1px solid #e0e0e0;
+  border-radius: 10px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0, 2px, 5px rgba(0, 0, 0, 0.05);
+  height: 300px;
+  width: 300px;
+  transition: transform 0.2 ease;
+  margin-left: 10px;
+}  
+
+.product-card:hover {
+  transform: translateY(-5px);
+}
+
+.image-wrapper img {
+  height: 300%;
+  width: 400%;
+  object-fit: contain;
+  padding: 20px;
+}
+
+.image-wrapper {
+  height: 300px;
+  width: 300px;
+  background-color: #f9f9f9;  
+}
+
+.Image-preview {
+  display: inline-block;
+  width: 300px;
+  vertical-align: top;
+  margin-right: 10px;
+}
+
+.Add-button {
+  background-color: rgb(255, 216, 20);
+  border: 1px;
+  border-radius: 16px;
+  height: 28px;
+  width: 100px;
+  font-weight: 300;
+  cursor: pointer;
+  margin-left: 20px;
+}
+
+.Add-button:hover {
+  opacity: 0.7;
+}
+
+.Add-button:active {
+  background-color: rgb(179, 89 ,20);
+}
+
+.Buy-button {
+  background-color: rgb(255, 164, 28);
+  border: 1px;
+  border-radius: 14px;
+  height: 28px;
+  width: 100px;
+  font-weight: 300;
+  cursor: pointer;
+}
+
+.Buy-button:hover {
+  opacity: 0.5;
+}
+
+.Buy-button:active {
+  background-color: rgb(179, 0, 0);
+}
+
+
+.product-button {
+  font-weight: bolder;
+  margin-left: 20px;
+}
+
+.price-button {
+  color:  rgb(0, 118, 0);
+  font-weight: 540;
+  margin-left: 20px;
+}
+
+.info-button {
+  font-weight: 520;
+  margin-left: 20px;
+}
